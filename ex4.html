@@ -1,0 +1,30 @@
+<script>
+    /*
+    PROBLEMA: Ingrediente Secreto
+    */
+
+    // ENTRADA
+    let ingredientes = ["Farinha", "Açúcar", "Ovos", "Sal", "Chocolate"];
+    let Pergunta1 = prompt("Existe algum ingrediente secreto? (sim ou não)").toLowerCase();
+    let Pergunta2;
+
+    // PROCESSAMENTO
+    if (Pergunta1 === 'sim') {
+        Pergunta2 = prompt("Qual é o ingrediente secreto?");
+
+        let posicaoIngrediente = ingredientes.indexOf(Pergunta2);
+
+        if (posicaoIngrediente !== -1) {
+            document.write("A receita contém o Ingrediente Secreto? SIM<br>");
+            document.write("Posição do Ingrediente Secreto: " + (posicaoIngrediente + 1));
+        } else {
+            document.write("A receita contém o Ingrediente Secreto? NÃO<br>");
+            document.write("O ingrediente não está na lista.");
+        }
+
+    } else {
+        document.write("A receita contém o Ingrediente Secreto? NÃO");
+    }
+</script>
+
+</script>
